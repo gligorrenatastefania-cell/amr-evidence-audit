@@ -6,6 +6,10 @@ A dataset built from the published literature by a program is only as good as th
 
 The working case is a corpus of 3,685 minimum inhibitory concentrations for 115 KPC β-lactamase variants, read out of 1,010 open-access papers. Over the course of building it, **nine extraction faults were found, and correcting them reversed the project's headline conclusion three times.** That sequence is the evidence, and this repository is organised around it.
 
+![Three conclusions, before and after the nine extraction faults were corrected](docs/conclusion-reversals.png)
+
+*Left: the median disagreement between two papers reporting the same variant in the same host. The 6–7 dilution gap that was first reported was the parser, not the laboratories. Right: how far a sequence-based model beats a constant baseline. Ceftazidime, the one drug the sequence appeared to predict, loses its advantage; meropenem, which appeared useless, becomes the only drug where the sequence helps. The figure is produced by [`scripts/figure_reversals.py`](scripts/figure_reversals.py).*
+
 Status: experimental research code. The corpus is a set of candidate values read by a program, not a validated database, and nothing here is fit for clinical or laboratory use.
 
 ## Why this is a methodological problem, not a bug report
