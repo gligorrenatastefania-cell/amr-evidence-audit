@@ -1,0 +1,35 @@
+meropenem, cloned background: 42 variants, target -1.5 [-6.1, 4.5] log2 mg/L
+leave-one-out, log2 mg/L (42 variants)
+median baseline          1.98                 36%
+hand-built               1.92                 33%
+esm, 10 components       1.76                 31%
+delta, 10 components     1.76                 31%
+
+ceftazidime, cloned background: 43 variants, target 6.0 [1.0, 8.5] log2 mg/L
+leave-one-out, log2 mg/L (43 variants)
+median baseline          1.39                 58%
+hand-built               1.72                 28%
+esm, 10 components       1.43                 37%
+delta, 10 components     1.43                 37%
+
+ceftazidime-avibactam, cloned background: 43 variants, target 4.5 [-2.0, 8.0] log2 mg/L
+leave-one-out, log2 mg/L (43 variants)
+median baseline          2.21                 33%
+hand-built               2.05                 40%
+esm, 10 components       1.85                 37%
+delta, 10 components     1.85                 37%
+
+cefiderocol, cloned background: 28 variants, target -1.0 [-4.1, 6.0] log2 mg/L
+leave-one-out, log2 mg/L (28 variants)
+median baseline          1.79                 50%
+hand-built               1.87                 36%
+esm, 10 components       1.87                 39%
+delta, 10 components     1.87                 39%
+
+cefepime, cloned background: 34 variants, target 4.8 [1.0, 9.0] log2 mg/L
+leave-one-out, log2 mg/L (34 variants)
+median baseline          1.66                 38%
+hand-built               1.60                 35%
+esm, 10 components       1.45                 38%
+delta, 10 components     1.45                 38%
+

@@ -1,0 +1,30 @@
+meropenem, cloned in E. coli: 33 variants, 6 of them censored (18%), 15 papers
+  interval MAE: model 1.59  baseline 2.74
+  exactly right (inside the interval): model 18%  baseline 12%
+  gain +1.15 log2 [+0.68, +2.14] (95%, resampling papers)
+  on the 27 exact measurements only: model 1.84  baseline 2.82
+ceftazidime-avibactam, cloned in E. coli: 39 variants, 4 of them censored (10%), 16 papers
+  interval MAE: model 1.90  baseline 1.90
+  exactly right (inside the interval): model 0%  baseline 13%
+  gain -0.01 log2 [-0.46, +0.39] (95%, resampling papers)
+  on the 35 exact measurements only: model 1.71  baseline 1.63
+cefepime, cloned in E. coli: 30 variants, 0 of them censored (0%), 12 papers
+  interval MAE: model 1.80  baseline 1.90
+  exactly right (inside the interval): model 0%  baseline 7%
+  gain +0.10 log2 [-0.68, +0.45] (95%, resampling papers)
+  on the 30 exact measurements only: model 1.80  baseline 1.90
+ceftazidime, cloned in E. coli: 34 variants, 11 of them censored (32%), 17 papers
+  interval MAE: model 0.99  baseline 0.70
+  exactly right (inside the interval): model 29%  baseline 53%
+  gain -0.28 log2 [-0.50, +0.11] (95%, resampling papers)
+  on the 23 exact measurements only: model 1.31  baseline 0.96
+cefiderocol, cloned in E. coli: 29 variants, 3 of them censored (10%), 7 papers
+  interval MAE: model 2.02  baseline 1.66
+  exactly right (inside the interval): model 0%  baseline 17%
+  gain -0.36 log2 [-1.32, +0.11] (95%, resampling papers)
+  on the 26 exact measurements only: model 1.66  baseline 1.50
+imipenem, cloned in E. coli: 15 variants, 3 of them censored (20%), 11 papers
+  interval MAE: model 2.43  baseline 3.07
+  exactly right (inside the interval): model 7%  baseline 0%
+  gain +0.64 log2 [-1.19, +2.32] (95%, resampling papers)
+  on the 12 exact measurements only: model 2.40  baseline 3.63

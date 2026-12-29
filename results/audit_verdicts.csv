@@ -1,0 +1,21 @@
+pmcid,allele,drug,value,verdict,note
+PMC10433922,KPC-125,meropenem-vaborbactam,16,correct,column MEM/VAB matches the pair
+PMC13021700,KPC-14,meropenem-vaborbactam,2,correct,column MEV
+PMC11619344,KPC-31,ceftazidime,>256,correct,column CAZ (R > 4)
+PMC13810512,KPC-178,ceftazidime-avibactam,32,correct,column C/A resolved to the pair
+PMC12406686,KPC-132,ceftazidime-avibactam,>64,correct,column C/A, 15-column row aligned
+PMC11721088,KPC-33,imipenem,16,correct,column IPM
+PMC13731179,KPC-95,ceftolozane-tazobactam,64,correct,column C/T in the E. coli HB4 block
+PMC11151810,KPC-2,ceftazidime-avibactam,64,wrong attribution,"row names KPC-2 and KPC-136; value could belong to either. Rule added: a row naming two variants is dropped. This row is no longer in the corpus."
+PMC11721088,KPC-33,cefepime,>128,correct,column FEP
+PMC13436382,KPC-61,cefepime,32,correct,column FEP; the neighbouring /4 columns are combinations and were not confused with it
+PMC12013264,KPC-3,aztreonam,16,correct,column ATM
+PMC13731179,KPC-132,cefiderocol,0.06,correct,column FDC/T is read as cefiderocol-taniborbactam in the corpus; this row is the plain FDC column
+PMC13810512,KPC-66,ceftazidime-avibactam,32,correct,column C/A
+PMC11721088,KPC-33,meropenem,64,correct,column MEM
+PMC11767272,KPC-3,ceftazidime,16,correct,column Ceftazidime MIC (mg/L)
+PMC13810512,KPC-85,ceftazidime,64,correct,column CAZ in the E. coli HB4 block
+PMC10913460,KPC-81,aztreonam-avibactam,0.125,derivative,"the construct is blaKPC-81 del_I173, a laboratory mutant of KPC-81. Rule added: such a row is flagged derivative=yes and excluded from the models."
+PMC13731179,KPC-66,cefepime,32,correct,column FEP in the E. coli HB4 block
+PMC11151810,KPC-137,ceftazidime,>128,correct,column CAZ
+PMC11619344,KPC-2,ceftazidime-avibactam,16,derivative,"the strain is E. coli HB4 KPC-2 L169T, a laboratory mutant, not KPC-2. Now flagged derivative=yes and excluded from the models."

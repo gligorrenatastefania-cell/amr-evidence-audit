@@ -1,0 +1,9 @@
+3685 values checked
+
+
+  same value repeated within one paper: 169 combinations (184 redundant rows)
+  (a variant measured in two panels of the same paper is legitimate; this is reported so it is not mistaken for independent evidence)
+
+  96 papers; the three largest supply 29.6% of all values (PMC13731179 432, PMC12013264 335, PMC12057356 323)
+  host stated for 51.9% of values; 1773 say nothing about the host
+  858 values (23.3%) are bounds, not point measurements

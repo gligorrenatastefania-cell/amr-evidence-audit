@@ -1,0 +1,17 @@
+Copyright (c) 2026 Renata Gligor. All rights reserved.
+
+This code and the data files produced by it may not be copied, modified,
+distributed or used, in whole or in part, without the written permission of the
+copyright holder.
+
+This licence covers only the material written for this project. It does not
+cover, and cannot grant any right in:
+
+- the published articles the values were read from, which remain under the
+  licences their publishers set (Europe PMC open-access subset);
+- the sequences and the allele catalogue, which are United States Government
+  works in the public domain (NCBI);
+- the auxiliary NDM-1 deposit of Beiji Lu and colleagues (Zenodo record
+  25517571, code under MIT and data under CC BY 4.0), which was examined but is
+  used in no result here and is not redistributed in this repository;
+- the ESM-2 model weights, by Meta, under the MIT licence.

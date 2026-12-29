@@ -1,0 +1,15 @@
+meropenem, mean features, 42 variants
+  MAE model 1.76  median 1.98
+  model closer on 22 variants, worse on 20
+  gain 0.22 log2 [-0.24, 0.67] (bootstrap 95%)
+  Wilcoxon p = 0.3718
+ceftazidime-avibactam, mean features, 43 variants
+  MAE model 1.85  median 2.21
+  model closer on 27 variants, worse on 16
+  gain 0.36 log2 [0.05, 0.67] (bootstrap 95%)
+  Wilcoxon p = 0.0292
+cefepime, mean features, 34 variants
+  MAE model 1.45  median 1.66
+  model closer on 19 variants, worse on 15
+  gain 0.21 log2 [0.09, 0.33] (bootstrap 95%)
+  Wilcoxon p = 0.0125

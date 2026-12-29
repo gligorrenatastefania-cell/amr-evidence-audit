@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "AMR Evidence Audit: auditing the robustness of scientific conclusions in automatically constructed biomedical datasets"
+message: >-
+  If you use this dataset or code, please cite it, and cite the original papers
+  each measurement came from; every row carries its PubMed Central identifier.
+type: dataset
+authors:
+  - family-names: Gligor
+    given-names: Renata
+abstract: >-
+  Minimum inhibitory concentrations for KPC beta-lactamase variants, extracted
+  from 1,010 open-access full texts, with the genetic background, host species
+  and source paper recorded per value; and an evaluation of whether the protein
+  sequence predicts the MIC the variant confers.
+keywords:
+  - antimicrobial resistance
+  - beta-lactamase
+  - KPC
+  - minimum inhibitory concentration
+  - text mining
+license: LicenseRef-All-Rights-Reserved
+version: 0.3.0
+date-released: "2026-12-29"

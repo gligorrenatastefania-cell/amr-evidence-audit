@@ -1,0 +1,12 @@
+Between-paper disagreement vs between-variant spread, E. coli cloned, log2 mg/L
+
+meropenem              alleles  38  multi-paper  19  median between-paper spread 0.0  SD across alleles 2.6
+ceftazidime-avibactam  alleles  43  multi-paper  22  median between-paper spread 1.5  SD across alleles 2.5
+ceftazidime            alleles  39  multi-paper  19  median between-paper spread 3.5  SD across alleles 1.7
+cefiderocol            alleles  29  multi-paper  14  median between-paper spread 1.8  SD across alleles 1.9
+cefepime               alleles  30  multi-paper  18  median between-paper spread 0.5  SD across alleles 1.9
+imipenem               alleles  19  multi-paper   3  median between-paper spread 2.0  SD across alleles 2.9
+meropenem-vaborbactam  alleles  11  multi-paper   4  median between-paper spread 2.3  SD across alleles 0.7
+imipenem-relebactam    alleles  11  multi-paper   3  median between-paper spread 2.5  SD across alleles 1.3
+cefepime-taniborbactam alleles  17  multi-paper   4  median between-paper spread 0.5  SD across alleles 0.8
+aztreonam              alleles  18  multi-paper   2  median between-paper spread 4.5  SD across alleles 2.5
